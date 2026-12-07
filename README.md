@@ -201,7 +201,15 @@ A memoir written after the birth of my son. About fatherhood, work, and the in-b
 ## All Public Projects
 
 <!-- REPOS:START -->
-_Auto-refreshed daily. Last updated: 2026-12-06._
+_Auto-refreshed daily. Last updated: 2026-12-07._
+
+### **[adopulse](https://github.com/JawedCIA/adopulse)**
+
+AdoPulse is a self-hosted analytics and monitoring dashboard for Azure DevOps Server, designed to also work with Azure DevOps Services. It shows agent health across pools, queue depth and wait times, running pipelines with stage progress, failed runs, work item and test statistics, usage, and platform health.
+
+`C#`
+
+---
 
 ### **[DevToolBox](https://github.com/JawedCIA/DevToolBox)**
 
@@ -288,14 +296,6 @@ First
 Personnel Repository for the OutSkill Generative AI Engineering Fellowship – contains assignments, personal projects, and curated resources related to generative AI, LLMs, and applied machine learning.
 
 `Jupyter Notebook`
-
----
-
-### **[AI-ML-DL-IITK](https://github.com/JawedCIA/AI-ML-DL-IITK)**
-
-IIT Kanpur Certificate Program on PYTHON for Artificial Intelligence Machine Learning and Deep Learning
-
-`Python`
 
 <!-- REPOS:END -->
 
