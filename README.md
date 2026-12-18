@@ -201,15 +201,7 @@ A memoir written after the birth of my son. About fatherhood, work, and the in-b
 ## All Public Projects
 
 <!-- REPOS:START -->
-_Auto-refreshed daily. Last updated: 2026-12-17._
-
-### **[adopulse](https://github.com/JawedCIA/adopulse)**
-
-AdoPulse is a self-hosted analytics and monitoring dashboard for Azure DevOps Server, designed to also work with Azure DevOps Services. It shows agent health across pools, queue depth and wait times, running pipelines with stage progress, failed runs, work item and test statistics, usage, and platform health.
-
-`C#`
-
----
+_Auto-refreshed daily. Last updated: 2026-12-18._
 
 ### **[DevToolBox](https://github.com/JawedCIA/DevToolBox)**
 
@@ -219,13 +211,21 @@ DevToolbox is a personal collection of utilities and tools developed for enhanci
 
 ---
 
+### **[adopulse](https://github.com/JawedCIA/adopulse)**
+
+AdoPulse is a self-hosted analytics and monitoring dashboard for Azure DevOps Server, designed to also work with Azure DevOps Services. It shows agent health across pools, queue depth and wait times, running pipelines with stage progress, failed runs, work item and test statistics, usage, and platform health.
+
+`C#`
+
+---
+
 ### **[c2-commandcenter](https://github.com/JawedCIA/c2-commandcenter)**
 
 The AI-powered CRM that runs your UAE real-estate brokerage and your public website. Battle-tested in production. Demo: c2.mannatai.com
 
 ---
 
-### **[AGENTARIUM3D](https://github.com/JawedCIA/AGENTARIUM3D)**
+### **[AGENTARIUM-3D](https://github.com/JawedCIA/AGENTARIUM-3D)**
 
 Agentarium3D: a living world of AI agents. Step inside a 3D floor where every desk is a specialist agent and work moves desk to desk through a delivery pipeline. three.js, no build  step.
 
