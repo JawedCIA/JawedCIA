@@ -201,7 +201,17 @@ A memoir written after the birth of my son. About fatherhood, work, and the in-b
 ## All Public Projects
 
 <!-- REPOS:START -->
-_Auto-refreshed daily. Last updated: 2026-12-24._
+_Auto-refreshed daily. Last updated: 2026-12-25._
+
+### **[mizaan-eval](https://github.com/JawedCIA/mizaan-eval)**
+
+Reproducible evaluation for Mizaan: a multi-agent LLM scoring system with human-governed memory consolidation.
+
+`Python`
+
+Live: [mizaan.mannatai.com/](https://mizaan.mannatai.com/)
+
+---
 
 ### **[DevToolBox](https://github.com/JawedCIA/DevToolBox)**
 
@@ -233,14 +243,6 @@ Agentarium3D: a living world of AI agents. Step inside a 3D floor where every de
 
 ---
 
-### **[ICAART2027](https://github.com/JawedCIA/ICAART2027)**
-
-_No description provided._
-
-`Python`
-
----
-
 ### **[orientation-atlas](https://github.com/JawedCIA/orientation-atlas)**
 
 An interactive orientation page for any field, built as a map of stations you explore one at a time, best used during onboarding or orientation.
@@ -254,16 +256,6 @@ An interactive orientation page for any field, built as a map of stations you ex
 Aapka Digital Muneem — self-hosted GST billing, POS, inventory & accounting for Indian small businesses.
 
 `JavaScript`
-
----
-
-### **[mizaan-eval](https://github.com/JawedCIA/mizaan-eval)**
-
-Reproducible evaluation for Mizaan: a multi-agent LLM scoring system with human-governed memory consolidation.
-
-`Python`
-
-Live: [mizaan.mannatai.com/](https://mizaan.mannatai.com/)
 
 ---
 
@@ -296,6 +288,14 @@ First
 Personnel Repository for the OutSkill Generative AI Engineering Fellowship – contains assignments, personal projects, and curated resources related to generative AI, LLMs, and applied machine learning.
 
 `Jupyter Notebook`
+
+---
+
+### **[AI-ML-DL-IITK](https://github.com/JawedCIA/AI-ML-DL-IITK)**
+
+IIT Kanpur Certificate Program on PYTHON for Artificial Intelligence Machine Learning and Deep Learning
+
+`Python`
 
 <!-- REPOS:END -->
 
