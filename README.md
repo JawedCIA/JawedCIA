@@ -201,7 +201,15 @@ A memoir written after the birth of my son. About fatherhood, work, and the in-b
 ## All Public Projects
 
 <!-- REPOS:START -->
-_Auto-refreshed daily. Last updated: 2026-12-26._
+_Auto-refreshed daily. Last updated: 2026-12-27._
+
+### **[orientation-atlas](https://github.com/JawedCIA/orientation-atlas)**
+
+An interactive orientation page for any field, built as a map of stations you explore one at a time, best used during onboarding or orientation.
+
+`JavaScript`
+
+---
 
 ### **[mizaan-eval](https://github.com/JawedCIA/mizaan-eval)**
 
@@ -238,14 +246,6 @@ The AI-powered CRM that runs your UAE real-estate brokerage and your public webs
 ### **[AGENTARIUM-3D](https://github.com/JawedCIA/AGENTARIUM-3D)**
 
 Agentarium3D: a living world of AI agents. Step inside a 3D floor where every desk is a specialist agent and work moves desk to desk through a delivery pipeline. three.js, no build  step.
-
-`JavaScript`
-
----
-
-### **[orientation-atlas](https://github.com/JawedCIA/orientation-atlas)**
-
-An interactive orientation page for any field, built as a map of stations you explore one at a time, best used during onboarding or orientation.
 
 `JavaScript`
 
