@@ -201,7 +201,15 @@ A memoir written after the birth of my son. About fatherhood, work, and the in-b
 ## All Public Projects
 
 <!-- REPOS:START -->
-_Auto-refreshed daily. Last updated: 2026-12-27._
+_Auto-refreshed daily. Last updated: 2026-12-28._
+
+### **[DevToolBox](https://github.com/JawedCIA/DevToolBox)**
+
+DevToolbox is a personal collection of utilities and tools developed for enhancing efficiency in development, automation, and cybersecurity tasks.
+
+`HTML`
+
+---
 
 ### **[orientation-atlas](https://github.com/JawedCIA/orientation-atlas)**
 
@@ -218,14 +226,6 @@ Reproducible evaluation for Mizaan: a multi-agent LLM scoring system with human-
 `Python`
 
 Live: [mizaan.mannatai.com/](https://mizaan.mannatai.com/)
-
----
-
-### **[DevToolBox](https://github.com/JawedCIA/DevToolBox)**
-
-DevToolbox is a personal collection of utilities and tools developed for enhancing efficiency in development, automation, and cybersecurity tasks.
-
-`HTML`
 
 ---
 
